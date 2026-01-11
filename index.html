@@ -1345,82 +1345,80 @@ bg-gradient-to-b from-purple-200 via-pink-100 to-white overflow-hidden" style="p
     </div>
 
     <div class="container mx-auto px-4 relative z-10">
-      <!-- Section Header -->
-      <div class="text-center mb-12">
-        <h2 class="text-4xl md:text-5xl font-bold text-gray-900">
-          Exhibition Information
-        </h2>
-        <p class="mt-2 text-gray-600">
-          Explore upcoming art exhibitions across India
-        </p>
-        <a href="exhibition.html"
-          class="inline-block mt-4 text-white bg-[#6C63FF] hover:bg-[#5750d3] font-semibold px-6 py-2 rounded-lg transition-all duration-300 shadow-lg">
-          More Info
-        </a>
-      </div>
+<!-- Exhibition Slider Section -->
+<section class="py-16 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-4">
 
-      <!-- Exhibition Grid -->
-      <div class="grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-        <!-- Card 1 -->
-        <div
-          class="exhibition-item bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 overflow-hidden relative z-10">
-          <div class="overflow-hidden">
-            <img src="assets/images/eve1.jpg" alt="Peepletree Art Gallery"
-              class="w-full h-60 object-cover hover:scale-105 transition-transform duration-500" />
-          </div>
-          <div class="p-6">
-            <h3 class="text-2xl font-semibold text-gray-900 mb-2">
-              Peepletree Art Gallery, Bangalore
-            </h3>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              269, 17th Cross Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080<br />
-              <strong>Date:</strong> 28th April 2024<br />
-              <strong>Time:</strong> 12:00-18:00 pm
-            </p>
-          </div>
-        </div>
+    <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">
+      Upcoming Art Exhibitions
+    </h2>
 
-        <!-- Card 2 -->
-        <div
-          class="exhibition-item bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 overflow-hidden relative z-10">
-          <div class="overflow-hidden">
-            <img src="assets/images/eve2.jpg" alt="Avisar Art Gallery"
-              class="w-full h-60 object-cover hover:scale-105 transition-transform duration-500" />
-          </div>
-          <div class="p-6">
-            <h3 class="text-2xl font-semibold text-gray-900 mb-2">
-              Avisar Art Gallery, Kolkata
-            </h3>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              33, Brahmo Samaj Rd, New Bakshi Bagan, Vivekananda Pally, Behala, Kolkata, West Bengal 700034<br />
-              <strong>Date:</strong> 30th May 2024<br />
-              <strong>Time:</strong> 15:00-20:00 pm
-            </p>
-          </div>
-        </div>
+    <!-- Slider Container -->
+    <div class="slider-container relative">
 
-        <!-- Card 3 -->
-        <div
-          class="exhibition-item bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 overflow-hidden relative z-10">
-          <div class="overflow-hidden">
-            <img src="assets/images/eve3.jpg" alt="Raja Ravi Varma Art Gallery"
-              class="w-full h-60 object-cover hover:scale-105 transition-transform duration-500" />
+      <!-- Prev Button -->
+      <button id="prevBtn" class="slider-btn">&#10094;</button>
+
+      <!-- Slider Window -->
+      <div class="slider-window overflow-hidden">
+        <div class="slider-track" id="sliderTrack">
+
+          <!-- Card 1 -->
+          <div class="exhibition-item card">
+            <img src="assets/images/eve1.jpg" alt="">
+            <div class="p-6">
+              <h3>Peepletree Art Gallery, Bangalore</h3>
+              <p>28 April 2024 · 12–18 PM</p>
+            </div>
           </div>
-          <div class="p-6">
-            <h3 class="text-2xl font-semibold text-gray-900 mb-2">
-              Raja Ravi Varma Art Gallery, Pune
-            </h3>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              Pandit Jawaharlal Nehru Cultural Center, Ghole Rd, opp. Mahatma Phule Museum, Shivajinagar, Pune,
-              Maharashtra 411005<br />
-              <strong>Date:</strong> 20th June 2024<br />
-              <strong>Time:</strong> 15:00-20:00 pm
-            </p>
+
+          <!-- Card 2 -->
+          <div class="exhibition-item card">
+            <img src="assets/images/eve2.jpg" alt="">
+            <div class="p-6">
+              <h3>Avisar Art Gallery, Kolkata</h3>
+              <p>30 May 2024 · 15–20 PM</p>
+            </div>
           </div>
+
+          <!-- Card 3 -->
+          <div class="exhibition-item card">
+            <img src="assets/images/eve3.jpg" alt="">
+            <div class="p-6">
+              <h3>Raja Ravi Varma Art Gallery, Pune</h3>
+              <p>20 June 2024 · 15–20 PM</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="exhibition-item card">
+            <img src="assets/images/AV-646_1139_1907.jpg" alt="">
+            <div class="p-6">
+              <h3>Jehangir Art Gallery, Mumbai</h3>
+              <p>5 July 2024 · 11–19 PM</p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="exhibition-item card">
+            <img src="assets/images/DSC2445.webp" alt="">
+            <div class="p-6">
+              <h3>NGMA, Delhi</h3>
+              <p>15 July 2024 · 10–18 PM</p>
+            </div>
+          </div>
+
         </div>
       </div>
+
+      <!-- Next Button -->
+      <button id="nextBtn" class="slider-btn">&#10095;</button>
+
     </div>
-  </section>
+  </div>
+</section>
+
+
   <section id="artwork-for-sale"
     class="relative py-16 bg-gradient-to-b from-[#f8f9ff] via-[#e0d7ff] to-[#ffffff] overflow-hidden">
     <!-- Floating Background Shapes -->
@@ -2270,6 +2268,7 @@ bg-gradient-to-b from-purple-200 via-pink-100 to-white overflow-hidden" style="p
         });
       </script>
       <script src="assets/js/card-hover-home.js"></script>
+        <script src="js/exhibitionSlider.js"></script>
 </body>
 
 </html>
